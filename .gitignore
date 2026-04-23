@@ -1,0 +1,17 @@
+# Never commit node_modules
+**/node_modules/
+
+# Never commit .env files
+**/.env
+**/.env.local
+**/.env.production
+
+# Build outputs
+**/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+**/*.bak
