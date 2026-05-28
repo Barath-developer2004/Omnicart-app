@@ -37,6 +37,10 @@ app.use(cors({
 }));
 
 // 3. Mount the API Routes
+app.get('/', (req, res) => {
+    res.send('OmniCart Backend is up and running!');
+});
+
 app.use('/api/users', userRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/cart', cartRoutes);
